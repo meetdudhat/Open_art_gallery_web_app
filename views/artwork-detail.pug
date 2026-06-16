@@ -1,0 +1,39 @@
+extends layout
+
+block content
+  section
+    h2= artwork.Title
+    img(src=artwork.Poster, alt=artwork.Title)
+    p Artist: #{artwork.Artist}
+    p Year: #{artwork.Year}
+    p Category: #{artwork.Category}
+    p Medium: #{artwork.Medium}
+    p Description: #{artwork.Description}
+
+    // Display Likes
+    p Total Likes: #{artwork.Likes.length}
+    if artwork.Likes.length > 0
+      ul
+        each like in artwork.Likes
+          li= like
+    // Like Button
+    button(type='button', onclick=`likeArtwork('${artwork._id}')`) Like
+    button(type='button', onclick=`dislikeArtwork('${artwork._id}')`) Dislike
+    
+    // Display Reviews
+    p Total Reviews: #{artwork.Reviews.length}
+    if artwork.Reviews.length > 0
+      ul
+        each review in artwork.Reviews
+          li= review.username + ': ' + review.reviewText
+
+    // Add Review Input
+    input#reviewInput(type='text', placeholder='Add your review...')
+
+    // Add Review Button
+    button(type='button', onclick=`addReview('${artwork._id}')`) Add Review
+    button(type='button', onclick=`removeReview('${artwork._id}')`) remove Review
+    br
+    br
+    
+    script(src='/artwork.js')

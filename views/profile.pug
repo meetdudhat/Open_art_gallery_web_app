@@ -1,0 +1,94 @@
+extends layout
+
+block content
+  h2 Profile
+  p Username: #{user.username}
+  p User Type: #{user.userType}
+  p Date of Birth: #{user.userDob}
+
+  button(type='button', onclick=`changeUserType('${user.userType}')`) Change User Type
+  br
+  br
+
+  // Section for Liked Artworks
+  if (user.likedArtworks.length > 0)
+    h3 Liked Artworks
+    ul
+      each artwork in user.likedArtworks
+        li
+          a(href=`/artworks/${artwork._id}`)= artwork.Title
+
+  br
+  br
+
+  // Section for Artworks with Reviews
+  if (user.artworksWithReviews.length > 0)
+    h3 Artworks with Reviews
+    ul
+      each artwork in user.artworksWithReviews
+        li
+          a(href=`/artworks/${artwork._id}`)= artwork.Title
+  br
+  br
+
+
+  // Section for Artworks with Reviews
+  if (user.enrolledWorkshops.length > 0)
+    h3 Enrolled Workshops
+    ul
+      each workshop in user.enrolledWorkshops
+        li
+          a(href=`/workshops`)= workshop.name
+  br
+  br
+
+  // Form for adding Artwork
+  h3 Add Artwork
+  form(id='addArtworkForm')
+    label(for='artworkTitle') Title:
+    input(type='text', id='artworkTitle', name='title', required)
+    br
+    label(for='artworkYear') Year:
+    input(type='text', id='artworkYear', name='year', required)
+    br
+    br
+    label(for='artworkCategory') Category:
+    input(type='text', id='artworkCategory', name='category', required)
+    br
+    br
+    label(for='artworkMedium') Medium:
+    input(type='text', id='artworkMedium', name='medium', required)
+    br
+    br
+    label(for='artworkDescription') Description:
+    input(type='text', id='artworkDescription', name='description', required)
+    br
+    br
+    label(for='artworkPoster') Poster URL:
+    input(type='text', id='artworkPoster', name='poster', required)
+    br
+    br
+    button(type='button', onclick=`addArtwork('${user.userType}')`)  Add Artwork
+
+  // Form for adding Workshop
+  h3 Add Workshop
+  form(id='addWorkshopForm')
+    label(for='workshopName') Name:
+    input(type='text', id='workshopName', name='name', required)
+    br
+    br
+    label(for='workshopTime') Time:
+    input(type='datetime-local', id='workshopTime', name='time', required)
+    br
+    br
+    label(for='workshopMinAge') Min Age:
+    input(type='number', id='workshopMinAge', name='minAge', required)
+    br
+    br
+    label(for='workshopMaxAge') Max Age:
+    input(type='number', id='workshopMaxAge', name='maxAge', required)
+    br
+    br
+    button(type='button', onclick=`addWorkshop('${user.userType}')`) Add Workshop
+
+  script(src='/profile.js')

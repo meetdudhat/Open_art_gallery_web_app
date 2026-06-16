@@ -1,0 +1,22 @@
+
+
+extends layout
+
+block content
+  h2 Register
+  form(id='registerForm')
+    label(for='username') Username:
+    input(type='text', id='username', name='username', required)
+    br
+    br
+    label(for='password') Password:
+    input(type='password', id='password', name='password', required)
+    br
+    br
+    
+    label(for='dob') Date of Birth:
+    input(type='date', id='dob', name='dob', required)
+    br
+    
+    button(type='button', onclick='registerUser()') Register
+    script(src='/register.js')  

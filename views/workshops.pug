@@ -1,0 +1,22 @@
+extends layout
+
+block content
+  h2 Workshops
+  each workshop in workshops
+    .workshop
+      h3= workshop.name
+      p Time: #{workshop.time}
+      p Min Age: #{workshop.minAge}
+      p Max Age: #{workshop.maxAge}
+      p Total participants : #{workshop.enrolled.length}
+      if workshop.enrolled.length > 0
+        p Enrolled Participants:
+          ul
+            each participant in workshop.enrolled
+              li= participant
+      else
+        p No participants enrolled yet
+      button(type='button', onclick=`enroll('${workshop._id}')`) Enroll in this workshop
+      br
+      br
+      script(src='/workshops.js')

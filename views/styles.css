@@ -1,0 +1,161 @@
+/* Reset some default styles */
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Apply a common font-family */
+  body {
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* Style the header */
+  header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+  }
+
+  /* Apply a subtle border and box shadow to artworks */
+.artwork {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+
+  .artwork img {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 0 auto; 
+  }
+
+  .artwork div {
+    display: block;
+    margin: 0 auto; 
+  }
+  
+  /* Style the navigation menu */
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: #444;
+    padding: 10px;
+  }
+  
+  nav li {
+    margin: 0;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  /* Style the main content */
+  section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+  }
+  
+  /* Style the artwork container */
+  .artwork {
+    margin-bottom: 20px;
+  }
+  
+  /* Style buttons */
+  button {
+    background-color: #333;
+    color: #fff;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* Style forms */
+  form {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  input,
+  button {
+    margin-bottom: 10px;
+  }
+  
+  /* Style images */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Style workshop participant list */
+  .workshop li {
+    list-style: none;
+  }
+
+  
+  /* styles.css */
+
+/* Reset default button styles */
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+  
+  /* Apply a common style for all buttons */
+  button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 5px;
+    font-size: 14px;
+    background-color: #3498db;
+    color: #fff;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Change background color on hover */
+  button:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Additional styling for forms */
+  form {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  form label {
+    margin-right: 10px;
+  }
+  
+  form input {
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Adjustments for buttons in specific scenarios */
+  /* Add specific class names to target buttons on certain pages */
+  /* For example, on the artists page */
+  .button-on-artists {
+    background-color: #2ecc71;
+  }
+  
+  .button-on-artists:hover {
+    background-color: #27ae60;
+  }
+  
+  /* Add more specific styles as needed */
+  

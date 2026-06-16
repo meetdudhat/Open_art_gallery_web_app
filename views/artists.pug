@@ -1,0 +1,7 @@
+extends layout
+
+block content
+  h2 All Artists
+  each artist in artists
+    p
+      a(href=`/artist/${artist}`)= artist

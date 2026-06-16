@@ -1,0 +1,25 @@
+extends layout
+
+block content
+  section
+    h2 Artist: #{artist}
+
+    each artwork in artworks
+      .artwork
+        img(src=artwork.Poster, alt=artwork.Title)
+        h3
+          a(href=`/artworks/${artwork._id}`)= artwork.Title
+        p= artwork.Description
+
+    // Display workshops hosted by the artist
+    if workshops && workshops.length > 0
+      h3 Workshops Hosted
+      ul
+        each workshop in workshops
+          li
+            h4
+              a(href=`/workshops/${workshop._id}`)= workshop.name
+            p Time: #{workshop.time}
+            p Min Age: #{workshop.minAge}
+            p Max Age: #{workshop.maxAge}
+            p Enrolled: #{workshop.enrolled.length}

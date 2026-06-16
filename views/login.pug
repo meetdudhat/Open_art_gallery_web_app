@@ -1,0 +1,17 @@
+extends layout
+
+block content
+  h2 Login
+  p Name:
+  input#username(type="text" name="username")
+  br 
+  br
+  p Password:
+  input#password(type="password" name="password")
+  br
+  br
+  button(type='submit' ,onclick='loginUser()') Login
+  p
+    | Don't have an account? 
+    a(href='/register') Register here.
+  script(src='/login.js') 

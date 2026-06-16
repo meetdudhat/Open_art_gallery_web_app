@@ -1,0 +1,42 @@
+
+
+//-   //link(rel='stylesheet', href='views/artworks.css')
+extends layout
+
+block content
+  h2 Artworks
+
+  // Add a form for filters
+  form(action='/artworks')
+    label(for='name') Name:
+    input(type='text', name='name')
+    label(for='artist') Artist:
+    input(type='text', name='artist')
+    label(for='category') Category:
+    input(type='text', name='category')
+    // Add more input fields for other filters as needed
+    button(type='submit') Apply Filters
+
+  each artwork in artworks
+    .artwork
+      
+      a(href=`/artworks/${artwork._id}`)
+        img(src=artwork.Poster, alt=artwork.Title)
+        h3= artwork.Title
+      p Artist name: #{artwork.Artist}
+      p Category: #{artwork.Category}
+      p Total Likes: #{artwork.Likes.length}
+      // Like Button
+      button(type='button', onclick=`likeArtwork('${artwork._id}')`) Like
+      button(type='button', onclick=`dislikeArtwork('${artwork._id}')`) Dislike
+      br
+      br
+
+      p Total Reviews: #{artwork.Reviews.length}
+      // Add Review Input
+      input#reviewInput(type='text', placeholder='Add your review...')
+      // Add Review Button
+      br
+      button(type='button', onclick=`addReview('${artwork._id}')`) Add Review
+      button(type='button', onclick=`removeReview('${artwork._id}')`) remove Review
+  script(src='/artwork.js')

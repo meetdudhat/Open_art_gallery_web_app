@@ -1,0 +1,130 @@
+[
+    {
+        "name": "Art Workshop 1",
+        "artist": "Corrine Hunt",
+        "time": "2023-12-28T10:00:00Z",
+        "minAge": 18,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "Art Workshop 2",
+        "artist": "Corrine Hunt",
+        "time": "2023-12-30T12:00:00Z",
+        "minAge": 15,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "Painting Masterclass",
+        "artist": "Luke",
+        "time": "2023-12-30T14:30:00Z",
+        "minAge": 16,
+        "maxAge": 80,
+        "enrolled": []
+    },
+    {
+        "name": "Sculpture Workshop",
+        "artist": "Anatoliy Kushch",
+        "time": "2023-12-29T11:00:00Z",
+        "minAge": 20,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "water color Workshop",
+        "artist": "Anatoliy Kushch",
+        "time": "2024-01-07T10:00:00Z",
+        "minAge": 19,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "Abstract Art Exploration",
+        "artist": "Lea Roche",
+        "time": "2023-12-31T13:45:00Z",
+        "minAge": 18,
+        "maxAge": 80,
+        "enrolled": []
+    },
+    {
+        "name": "Printmaking Workshop",
+        "artist": "Jim Dine",
+        "time": "2023-12-28T09:30:00Z",
+        "minAge": 25,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "Digital Art Techniques",
+        "artist": "Shari Hatt",
+        "time": "2023-12-30T12:15:00Z",
+        "minAge": 16,
+        "maxAge": 80,
+        "enrolled": []
+    },
+    {
+        "name": "Procreate Techniques",
+        "artist": "Shari Hatt",
+        "time": "2023-12-30T12:15:00Z",
+        "minAge": 16,
+        "maxAge": 80,
+        "enrolled": []
+    },
+    {
+        "name": "Illustration workshop",
+        "artist": "Shari Hatt",
+        "time": "2023-12-31T12:15:00Z",
+        "minAge": 20,
+        "maxAge": 80,
+        "enrolled": []
+    },
+    {
+        "name": "Landscape Painting",
+        "artist": "Sebastian McKinnon",
+        "time": "2023-12-29T10:30:00Z",
+        "minAge": 20,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "Japanese Calligraphy",
+        "artist": "Kimika Hara",
+        "time": "2023-12-31T14:00:00Z",
+        "minAge": 18,
+        "maxAge": 80,
+        "enrolled": []
+    },
+    {
+        "name": "African Art Expressions",
+        "artist": "Keith Mallett",
+        "time": "2023-12-28T11:45:00Z",
+        "minAge": 25,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "Abstract Mindfulness",
+        "artist": "ArtMind",
+        "time": "2023-12-30T13:30:00Z",
+        "minAge": 16,
+        "maxAge": 80,
+        "enrolled": []
+    },
+    {
+        "name": "Starry Night Painting",
+        "artist": "Vincent Van Gogh",
+        "time": "2023-12-29T12:00:00Z",
+        "minAge": 20,
+        "maxAge": 99,
+        "enrolled": []
+    },
+    {
+        "name": "Street Art Techniques",
+        "artist": "Banksy",
+        "time": "2023-12-31T15:00:00Z",
+        "minAge": 18,
+        "maxAge": 80,
+        "enrolled": []
+    }
+]
